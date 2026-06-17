@@ -3,15 +3,12 @@
 [![npm version](https://img.shields.io/npm/v/oxc-plugin-react-compiler)](https://www.npmjs.com/package/oxc-plugin-react-compiler)
 [![license](https://img.shields.io/npm/l/oxc-plugin-react-compiler)](LICENSE)
 
-> [!WARNING]
-> **Experimental**: This project may have edge cases where behavior differs from the official React Compiler plugin. If you encounter any differences, please [open an issue](https://github.com/eve0415/oxc-plugin-react-compiler/issues/new) with a detailed description and a minimal reproduction so we can investigate.
+> [!IMPORTANT]
+> **This repository is archived.** This community project proved that a Rust-based React Compiler was viable — and achieved 100% conformance parity with the upstream implementation. That mission is now complete: [oxlint v1.70.0](https://github.com/oxc-project/oxc/releases/tag/oxlint_v1.70.0) ships native `react-compiler` rule support, and the React team is [officially porting the compiler to Rust](https://github.com/nicolo-ribaudo/react/pull/36173) themselves. This repo is no longer maintained.
 
 ## About the Project
 
-`oxc-plugin-react-compiler` is an experimental project aiming to port the original [`babel-plugin-react-compiler`](https://github.com/facebook/react/tree/main/compiler) to a Rust-based implementation on top of the [OXC](https://github.com/oxc-project/oxc) toolchain.
-
-> [!NOTE]
-> **Disclaimer:** This is a community-driven project. It is **not** an official project from the React team or OXC, and we are not affiliated with Meta, the React core team, or the OXC project.
+`oxc-plugin-react-compiler` is a Rust port of the original [`babel-plugin-react-compiler`](https://github.com/facebook/react/tree/main/compiler) built on top of the [OXC](https://github.com/oxc-project/oxc) toolchain.
 
 The primary goal is to achieve **exact behavior** alignment with the original React Compiler implementation while leveraging the performance benefits of Rust.
 
